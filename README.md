@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="source/header.svg" alt="Manfred Monge — Systems Engineer" width="100%"/>
+<img src="source/header.svg" alt="Manfred Monge — Cloud &amp; Security Engineer" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Systems+Engineer+%7C+Linux+%26+Cybersecurity;12%2B+years+keeping+enterprise+systems+up;SRE+mindset%3A+automate%2C+measure%2C+improve;Built+in+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Cloud+%26+Security+Engineer+%7C+AWS+%C2%B7+Terraform;12%2B+years+in+Linux%2C+SIEM+%26+enterprise+ops;Infrastructure+as+code%2C+secure+by+default;Built+in+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7" alt="Typing SVG" /></a>
 
 [![Status](https://img.shields.io/badge/status-open_to_opportunities-22c55e?style=for-the-badge)](https://www.linkedin.com/in/manfred-monge/)
-[![Focus](https://img.shields.io/badge/focus-SRE_%7C_Security_%7C_Automation-38bdf8?style=for-the-badge)](#-what-i-do)
+[![Focus](https://img.shields.io/badge/focus-Cloud_%7C_Security_%7C_IaC-38bdf8?style=for-the-badge)](#-what-i-do)
 [![Profile views](https://komarev.com/ghpvc/?username=ManfredM10&color=0ea5e9&style=for-the-badge&label=profile+views)](https://github.com/ManfredM10)
 
 </div>
@@ -16,6 +16,9 @@ Systems Engineer in Cartago, Costa Rica, with **12+ years** in Linux administrat
 support and ITIL change management for enterprise clients — IBM, Kyndryl, Kaiser Permanente,
 Tek-Experts. Today I work on **IBM QRadar SIEM** support and high-availability deployments.
 I like turning repetitive, error-prone manual work into small, well-tested tools.
+
+Now I'm moving into **Cloud & Security Engineering on AWS**: building infrastructure hands-on, codifying it
+with **Terraform** (including importing live resources into a remote, locked state) and hardening it with automation.
 
 ## 🏆 Certifications & training
 
@@ -61,8 +64,9 @@ I like turning repetitive, error-prone manual work into small, well-tested tools
 ![Disaster recovery](https://img.shields.io/badge/Disaster_recovery-334155?style=flat)
 ![ISO / GDPR](https://img.shields.io/badge/ISO_%7C_GDPR_compliance-334155?style=flat)
 
-**Cloud & containers**
+**Cloud, IaC & containers**
 ![AWS](https://img.shields.io/badge/AWS-232f3e?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844fba?style=flat&logo=terraform&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078d4?style=flat&logo=microsoftazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326ce5?style=flat&logo=kubernetes&logoColor=white)
@@ -90,6 +94,8 @@ I like turning repetitive, error-prone manual work into small, well-tested tools
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**aws-sre-platform**](https://github.com/ManfredM10/aws-sre-platform) | An AWS platform built week by week from the CLI, then codified with Terraform: VPC with public/private subnets, a containerized API on EC2 behind an ALB (SSM-only, IMDSv2), a private RDS PostgreSQL, and CloudWatch + SNS alerting tested in a game day. The live VPC and security groups were imported into Terraform (18 resources) with an encrypted, versioned S3 backend and state locking. *In progress.* | AWS (VPC · EC2 · ALB · RDS · CloudWatch · SNS · SSM) · Terraform · Docker |
+| [**iac-fundamentals**](https://github.com/ManfredM10/iac-fundamentals) | Zero-cost local exercises that prove how Terraform really behaves — plan symbols, state and drift, `for_each`, saved and stale plans, unmanaged resources, modules — with each lesson mapped back to AWS. | Terraform · HCL |
 | [**restaurant-simulation-API**](https://github.com/ManfredM10/restaurant-simulation-API) | A FastAPI service that simulates restaurant orders and exposes `/metrics`, deployed on a local Kubernetes cluster with a full observability stack: Prometheus scraping, Alertmanager rules and Grafana dashboards. An SRE lab end to end. | Python · FastAPI · Docker · Kubernetes (Minikube) · Prometheus · Grafana |
 | [**card-installment-tracker**](https://github.com/ManfredM10/card-installment-tracker) [![tests](https://github.com/ManfredM10/card-installment-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/ManfredM10/card-installment-tracker/actions) | Tracks credit-card purchases financed in installments. Config-driven rules generate an Excel with live formulas; paid installments are inferred from the date. Tests recalculate the workbook with LibreOffice and check it against the Python model. | Python · openpyxl · pytest · Actions |
 | [**landed-cost-pricer**](https://github.com/ManfredM10/landed-cost-pricer) [![tests](https://github.com/ManfredM10/landed-cost-pricer/actions/workflows/tests.yml/badge.svg)](https://github.com/ManfredM10/landed-cost-pricer/actions) | Parses supplier invoice PDFs, allocates freight by weight and fees by value, splits cases into sellable units and prices each one with live margins. | Python · Streamlit · pdfplumber · pandas |
